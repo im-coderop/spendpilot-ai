@@ -1,1 +1,0 @@
-"""SpendPilot AI FastAPI backend."""
